@@ -162,3 +162,36 @@ a{color:inherit}
 .mtile .ph{aspect-ratio:5/4}
 .members .m-note{margin-top:4px}
 @media (min-height:1000px){.mtile .ph{aspect-ratio:1/1}}
+
+/* ===== v3: fit contents / feature / members pages on one screen ===== */
+.page.contents{padding-top:12px;padding-bottom:64px}
+.contents h2{font-size:33px}
+.contents .rule{margin:5px 0}
+.pickup{margin-top:6px}
+.pk-cards{gap:6px;margin-top:6px}
+.pk-card img{aspect-ratio:3/2}
+.pk-card .pk-name{font-size:15px;margin-top:3px}
+.pk-card .pk-note{font-size:9px}
+.toc-sections{margin-top:6px}
+.toc-sec h3{font-size:9.5px;letter-spacing:.18em;white-space:nowrap}
+.toc-row{padding:1.1px 0}
+.toc-row .g{font-size:13px}
+.feature h2{font-size:42px}
+.feature .hero,.feature .hero-typo{flex-basis:20%}
+.feature .meta{margin-top:7px}
+.feature .story{font-size:12px;line-height:1.6;margin-top:6px}
+.feature .buzz{margin-top:8px}
+.feature .buzz li{font-size:10.5px;line-height:1.45}
+.feature .songs{margin-top:7px}
+.song{padding:3px 0}
+.feature .srcs{padding-top:5px}
+.page.members{padding-top:14px}
+.members .m-head h2{font-size:26px}
+.mgrid{gap:8px}
+.mgrid.many{grid-template-columns:repeat(4,1fr)}
+.mtile .ph{aspect-ratio:3/2}
+.mgrid.many .mtile .ph{aspect-ratio:4/3}
+.mtile .mt{font-size:8.5px;line-height:1.45}
+.mtile .pf{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mgrid.many .mtile .pf{-webkit-line-clamp:3}
+.mtile .tag{white-space:nowrap}
