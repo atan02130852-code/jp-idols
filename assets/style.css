@@ -384,3 +384,10 @@ a{color:inherit}
 .mtile .mt{margin-top:10px}
 .members .m-note{font-size:7.5px;line-height:1.45}
 .members .m-head{padding-bottom:4px}
+
+/* ==== v23: targeted fit for the last 5 pages ==== */
+.mgrid.asp24 .ph{aspect-ratio:2.4/1}
+.feature .hero{flex-basis:32%;min-height:120px}
+.feature .hero-typo{flex-basis:32%;min-height:120px}
+.feature .srcs{margin-top:2px}
+.feature .songs{margin-top:4px}
