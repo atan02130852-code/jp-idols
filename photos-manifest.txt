@@ -1,0 +1,2 @@
+img0.b64 images/groups/jo1.webp
+img1.b64 images/gems/sweetsteady.webp
