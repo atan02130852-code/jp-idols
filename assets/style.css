@@ -293,3 +293,10 @@ a{color:inherit}
 .mgrid.asp169 .ph{aspect-ratio:16/9}
 .mgrid.pfc5 .pf{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .mgrid.roomy .mtile.lastc{grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}
+
+/* ==== v17: unified member pages (<=8 single) + compact gem ==== */
+.mgrid.tight{gap:10px}
+.gem.compact{padding:8px 10px;gap:10px;margin-top:10px}
+.gem.compact .gem-ph{width:64px;height:64px}
+.gem.compact .gem-facts li{font-size:9px;line-height:1.45}
+.gem.compact .gem-catch{font-size:10.5px}
