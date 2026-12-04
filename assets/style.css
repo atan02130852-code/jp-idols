@@ -253,3 +253,8 @@ a{color:inherit}
 .toc-sec h3{white-space:normal;letter-spacing:.12em}
 .toc-row{min-width:0}
 .toc-row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ==== v12: long profiles must not clamp away ==== */
+.mgrid.many .ph{aspect-ratio:4/3}
+.mgrid.many .pf{-webkit-line-clamp:7}
+.mgrid.mid .pf{-webkit-line-clamp:4}
