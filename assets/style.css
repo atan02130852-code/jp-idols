@@ -215,3 +215,7 @@ a{color:inherit}
 .gem-facts{list-style:none;margin-top:3px}
 .gem-facts li{font-size:9.8px;line-height:1.5;color:#444;padding-left:11px;position:relative}
 .gem-facts li::before{content:"—";position:absolute;left:0;color:var(--rose)}
+
+/* ==== v7: gem name wrap ==== */
+.gem-name{white-space:nowrap}
+.gem-catch{font-size:10.5px}
