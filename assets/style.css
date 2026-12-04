@@ -288,3 +288,8 @@ a{color:inherit}
   .page.toc .toc-head{margin-bottom:6px}
   .page.toc .toc-grid{gap:8px 10px}
 }
+
+/* ==== v16: split-page balance fixes ==== */
+.mgrid.asp169 .ph{aspect-ratio:16/9}
+.mgrid.pfc5 .pf{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.mgrid.roomy .mtile.lastc{grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}
