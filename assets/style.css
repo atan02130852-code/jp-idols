@@ -391,3 +391,10 @@ a{color:inherit}
 .feature .hero-typo{flex-basis:32%;min-height:120px}
 .feature .srcs{margin-top:2px}
 .feature .songs{margin-top:4px}
+
+/* ==== v24: final fit for JO1/ME:I B pages and WS feature ==== */
+.feature .hero{flex-basis:32%;min-height:100px}
+.feature .hero-typo{flex-basis:32%;min-height:100px}
+.feature .story{font-size:10.5px;line-height:1.47}
+.feature .meta{margin-top:3px}
+.feature h2{font-size:36px}
