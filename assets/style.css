@@ -373,3 +373,14 @@ a{color:inherit}
 .members .m-note{font-size:8px;line-height:1.5;margin-top:4px}
 .mtile .pf{line-height:1.42}
 .members .m-head h2{font-size:24px}
+
+/* ==== v22: last-mile fit ==== */
+.feature .hero{flex-basis:32%;min-height:140px}
+.feature .hero-typo{flex-basis:32%;min-height:140px}
+.feature .story{line-height:1.5}
+.feature .srcs{margin-top:4px}
+.gem.compact .gem-facts li{line-height:1.4}
+.mgrid{gap:6px}
+.mtile .mt{margin-top:10px}
+.members .m-note{font-size:7.5px;line-height:1.45}
+.members .m-head{padding-bottom:4px}
