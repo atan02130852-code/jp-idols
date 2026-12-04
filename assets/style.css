@@ -219,3 +219,23 @@ a{color:inherit}
 /* ==== v7: gem name wrap ==== */
 .gem-name{white-space:nowrap}
 .gem-catch{font-size:10.5px}
+
+/* ==== v8: natural flow on members pages (no spread, no overlap) ==== */
+.mgrid{flex:0 1 auto;align-content:start}
+.mgrid.mid .ph{aspect-ratio:4/3}
+.mgrid.mid .pf{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gem{margin-top:10px;padding:6px 8px}
+.gem-ph img{width:48px;height:56px}
+.gem-typo{width:48px;height:56px;font-size:21px}
+.gem-facts li{font-size:9.5px;line-height:1.45}
+
+/* ==== v9: contents compaction + bottom clearance ==== */
+.page{padding-bottom:96px}
+.toc-sections{justify-content:flex-start;gap:7px}
+.toc-sec h3{margin-bottom:1px}
+.toc-row{padding:1.8px 0;font-size:12.5px}
+.pk-cards{gap:8px}
+.pk-card .ph{aspect-ratio:16/8}
+.pk-card .cap{padding:5px 8px 6px}
+.pk-card .cap .t{font-size:12.5px}
+.pk-card .cap .d{font-size:9px;line-height:1.45}
