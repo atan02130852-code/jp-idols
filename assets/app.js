@@ -49,3 +49,42 @@ document.querySelectorAll('[data-goto]').forEach(a => {
 spreadMQ.addEventListener('change', () => { buildDots(); show(cur); });
 buildDots();
 show(0);
+
+// ---- opening animation ----
+const openerEl = document.getElementById('opener');
+const opFlipEl = document.getElementById('opFlip');
+let flipping = false;
+function playFlip(done){
+  if (!opFlipEl) { done && done(); return; }
+  opFlipEl.hidden = false;
+  setTimeout(() => { opFlipEl.hidden = true; done && done(); }, 920);
+}
+const showOrig = show;
+show = function(i, anim){
+  const target = base(Math.max(0, Math.min(pages.length - 1, i)));
+  if (!flipping && cur === 1 && target === 2) {
+    flipping = true;
+    playFlip(() => { flipping = false; showOrig(i, anim); });
+    return;
+  }
+  showOrig(i, anim);
+};
+if (openerEl) {
+  let seen = false;
+  try { seen = !!localStorage.getItem('jp-idols-opened'); } catch (e) {}
+  if (!seen) {
+    openerEl.hidden = false;
+    const finishOpen = () => {
+      try { localStorage.setItem('jp-idols-opened', '1'); } catch (e) {}
+      openerEl.hidden = true;
+      showOrig(1, true);
+    };
+    document.getElementById('opMag').addEventListener('click', () => {
+      openerEl.classList.add('zoom');
+      setTimeout(() => openerEl.classList.add('open'), 650);
+      setTimeout(finishOpen, 1180);
+    });
+    document.getElementById('opSkip').addEventListener('click', finishOpen);
+    openerEl.addEventListener('click', e => { if (e.target === openerEl) finishOpen(); });
+  }
+}
