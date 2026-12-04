@@ -62,12 +62,13 @@ function playFlip(done){
   opFlipEl.classList.remove('run');
   void opFlipEl.offsetWidth;
   opFlipEl.classList.add('run');
-  setTimeout(() => { opFlipEl.hidden = true; opFlipEl.classList.remove('run'); done && done(); }, 1250);
+  setTimeout(() => { opFlipEl.hidden = true; opFlipEl.classList.remove('run'); done && done(); }, 1450);
 }
 const showOrig = show;
 show = function(i, anim){
   const target = base(Math.max(0, Math.min(pages.length - 1, i)));
-  if (!flipping && cur === 1 && target === 2 && canAnimate) {
+  const fromToc = isSpread() ? (cur === 0) : (cur === 1);
+  if (!flipping && fromToc && target === 2 && canAnimate) {
     flipping = true;
     playFlip(() => { flipping = false; showOrig(i, anim); requestAnimationFrame(fitVisible); });
     return;

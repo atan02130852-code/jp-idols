@@ -403,19 +403,19 @@ a{color:inherit}
 .page{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 .op-flip{perspective:1400px;background:rgba(28,22,18,.28)}
 .op-flip i{inset:4% 3% 4% 6%;background-image:repeating-linear-gradient(180deg,transparent 0 25px,rgba(90,70,50,.13) 25px 26px),linear-gradient(90deg,rgba(0,0,0,.14),transparent 14%),linear-gradient(100deg,#fffdf8,#f4e9d6);box-shadow:0 8px 26px rgba(0,0,0,.28);opacity:0;animation:none}
-.op-flip.run i{animation:opFlip2 .5s cubic-bezier(.45,.05,.6,1) both}
+.op-flip.run i{animation:opFlip2 .55s cubic-bezier(.45,.05,.6,1) both}
 .op-flip.run i:nth-child(1){animation-delay:0s}
-.op-flip.run i:nth-child(2){animation-delay:.05s}
-.op-flip.run i:nth-child(3){animation-delay:.1s}
-.op-flip.run i:nth-child(4){animation-delay:.15s}
-.op-flip.run i:nth-child(5){animation-delay:.2s}
-.op-flip.run i:nth-child(6){animation-delay:.25s}
-.op-flip.run i:nth-child(7){animation-delay:.3s}
-.op-flip.run i:nth-child(8){animation-delay:.35s}
-.op-flip.run i:nth-child(9){animation-delay:.4s}
-.op-flip.run i:nth-child(10){animation-delay:.45s}
-.op-flip.run i:nth-child(11){animation-delay:.5s}
-.op-flip.run i:nth-child(12){animation-delay:.55s}
+.op-flip.run i:nth-child(2){animation-delay:.06s}
+.op-flip.run i:nth-child(3){animation-delay:.12s}
+.op-flip.run i:nth-child(4){animation-delay:.18s}
+.op-flip.run i:nth-child(5){animation-delay:.24s}
+.op-flip.run i:nth-child(6){animation-delay:.3s}
+.op-flip.run i:nth-child(7){animation-delay:.36s}
+.op-flip.run i:nth-child(8){animation-delay:.42s}
+.op-flip.run i:nth-child(9){animation-delay:.48s}
+.op-flip.run i:nth-child(10){animation-delay:.54s}
+.op-flip.run i:nth-child(11){animation-delay:.6s}
+.op-flip.run i:nth-child(12){animation-delay:.66s}
 @keyframes opFlip2{0%{transform:rotateY(0deg);opacity:1}80%{opacity:1}100%{transform:rotateY(-178deg);opacity:.3}}
 
 /* ==== v26: fit-to-screen scaling (book format, no scrolling) ==== */
