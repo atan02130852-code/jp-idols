@@ -262,3 +262,29 @@ a{color:inherit}
 /* ==== v13: taller hero option + TOC trim ==== */
 .feature .hero.tall{flex:0 0 36%}
 .toc-row{padding:1px 0}
+
+/* ==== v14: roomy split pages (2-col large tiles) ==== */
+.mgrid.roomy{grid-template-columns:repeat(2,1fr);gap:14px 12px}
+.mgrid.roomy .nm{font-size:14.5px}
+.mgrid.roomy .mt{font-size:9.5px}
+.mgrid.roomy .pf{font-size:10px;line-height:1.5}
+.mgrid.asp32 .ph{aspect-ratio:3/2}
+.mgrid.asp43 .ph{aspect-ratio:4/3}
+.mgrid.asp11 .ph{aspect-ratio:1/1}
+.mgrid.pfc2 .pf{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mgrid.pfc3 .pf{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mgrid.pfc4 .pf{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ==== v15: TOC short-viewport safety ==== */
+.page.toc .pickups{margin-bottom:8px}
+@media (max-height:760px){
+  .page.toc .sec h3{font-size:10px;margin-bottom:3px}
+  .page.toc .trow{padding:4px 8px;gap:6px}
+  .page.toc .trow .no{font-size:13px}
+  .page.toc .trow .nm{font-size:11.5px}
+  .page.toc .trow .ct{font-size:8px}
+  .page.toc .pickups{gap:6px;margin-bottom:6px}
+  .page.toc .pick{height:86px}
+  .page.toc .toc-head{margin-bottom:6px}
+  .page.toc .toc-grid{gap:8px 10px}
+}
