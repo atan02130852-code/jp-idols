@@ -355,3 +355,21 @@ a{color:inherit}
 .feature .hero.contain{position:relative;overflow:hidden;background:#1c1a20}
 .feature .hero.contain img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;display:block}
 .feature .hero.contain img.bg{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;filter:blur(16px) brightness(.8);transform:scale(1.15)}
+
+/* ==== v21: final compaction for dense pages ==== */
+.feature .hero{flex-basis:32%;min-height:150px}
+.feature .hero-typo{flex-basis:32%;min-height:150px}
+.feature h2{font-size:38px}
+.feature .story{font-size:10.8px;line-height:1.54}
+.feature .buzz li{font-size:10px;line-height:1.45}
+.feature .buzz h4,.feature .songs h4{margin-bottom:3px}
+.feature .song{padding:2px 0}
+.feature .srcs{font-size:8px;line-height:1.45;margin-top:6px}
+.mgrid.asp21 .ph{aspect-ratio:2/1}
+.gem.compact{padding:6px 8px}
+.gem.compact .gem-ph{width:56px;height:56px}
+.gem.compact .gem-ph img{width:56px;height:56px}
+.gem-facts{font-size:9.5px;line-height:1.48}
+.members .m-note{font-size:8px;line-height:1.5;margin-top:4px}
+.mtile .pf{line-height:1.42}
+.members .m-head h2{font-size:24px}
