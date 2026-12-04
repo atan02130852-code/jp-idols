@@ -202,3 +202,16 @@ a{color:inherit}
 /* ===== v5: feature hero absorbs overflow; profile clamp relaxed in 4-col grid ===== */
 .feature .hero,.feature .hero-typo{flex:0 1 20%;min-height:96px}
 .mgrid.many .mtile .pf{font-size:9px;-webkit-line-clamp:4}
+
+/* ==== v6: gem corner + order fix ==== */
+.gem{display:flex;gap:10px;background:#fdf3f5;border:1px solid var(--pink);border-left:4px solid var(--rose);padding:8px 10px}
+.gem-side{flex:0 0 54px;text-align:center}
+.gem-ph img{width:54px;height:64px;object-fit:cover;object-position:50% 20%;display:block}
+.gem-typo{width:54px;height:64px;background:var(--ink);color:#fff;font-family:var(--disp);font-size:24px;display:flex;align-items:center;justify-content:center}
+.gem-label{font-family:var(--disp);font-size:8.5px;letter-spacing:.12em;color:var(--rose);margin-top:4px;line-height:1.5}
+.gem-tx{flex:1;min-width:0}
+.gem-catch{font-size:11px;font-weight:700;line-height:1.55}
+.gem-name{font-family:var(--disp);color:var(--rose);margin-right:6px;font-size:12.5px}
+.gem-facts{list-style:none;margin-top:3px}
+.gem-facts li{font-size:9.8px;line-height:1.5;color:#444;padding-left:11px;position:relative}
+.gem-facts li::before{content:"—";position:absolute;left:0;color:var(--rose)}
