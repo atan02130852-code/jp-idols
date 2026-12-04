@@ -67,12 +67,6 @@ function playFlip(done){
 const showOrig = show;
 show = function(i, anim){
   const target = base(Math.max(0, Math.min(pages.length - 1, i)));
-  const fromToc = isSpread() ? (cur === 0) : (cur === 1);
-  if (!flipping && fromToc && target === 2 && canAnimate) {
-    flipping = true;
-    playFlip(() => { flipping = false; showOrig(i, anim); requestAnimationFrame(fitVisible); });
-    return;
-  }
   showOrig(i, anim);
   requestAnimationFrame(fitVisible);
 };
