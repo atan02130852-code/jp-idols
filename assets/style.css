@@ -140,3 +140,25 @@ a{color:inherit}
   .cover h1{font-size:62px}
   .mtile .ph{aspect-ratio:4/3}
 }
+
+/* ===== v2: device-check fixes (dots ballooned over content, pages overflowed) ===== */
+#dots{display:none}
+.nav{background:linear-gradient(transparent,rgba(255,255,255,.96) 55%);padding-top:6px}
+.nav>button{flex:0 0 auto}
+.cover h1 .jp{font-size:23px;letter-spacing:.16em;white-space:nowrap}
+.feature .f-head h2{flex:1;min-width:0}
+.feature h2 .jp{font-size:14.5px;letter-spacing:.1em}
+.feature .hero,.feature .hero-typo{flex-basis:23%}
+.feature .story{line-height:1.68}
+.feature .buzz li{padding-top:2px;padding-bottom:2px;font-size:11px}
+.feature .songs{margin-top:8px}
+.pk-card img{aspect-ratio:1/1}
+.pk-card .pk-note{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.toc-sections{margin-top:9px}
+.toc-row{padding:1.6px 0}
+.toc-row .g{font-size:13.5px}
+.toc-sec h3{padding-bottom:2px;margin-bottom:2px}
+.mgrid{gap:10px 8px}
+.mtile .ph{aspect-ratio:5/4}
+.members .m-note{margin-top:4px}
+@media (min-height:1000px){.mtile .ph{aspect-ratio:1/1}}
