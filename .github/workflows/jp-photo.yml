@@ -1,0 +1,33 @@
+name: jp-idols-photo
+on:
+  push:
+    paths:
+      - photos-manifest.txt
+jobs:
+  place:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Place photos
+        run: |
+          python3 - <<'PYEOF'
+          import base64, os
+          for line in open('photos-manifest.txt'):
+              line = line.strip()
+              if not line:
+                  continue
+              b64, target = line.split(None, 1)
+              os.makedirs(os.path.dirname(target) or '.', exist_ok=True)
+              open(target, 'wb').write(base64.b64decode(open(b64).read()))
+              os.remove(b64)
+          os.remove('photos-manifest.txt')
+          PYEOF
+      - name: Commit placed photos
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add -A
+          git commit -m "Place photos" || echo "nothing to commit"
+          git push
