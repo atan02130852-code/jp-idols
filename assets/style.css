@@ -246,3 +246,10 @@ a{color:inherit}
 .toc-sections{display:grid;grid-template-columns:1fr 1fr;gap:9px 20px;align-content:start}
 .toc-row{font-size:12px;padding:1.4px 0}
 .pk-card .ph{aspect-ratio:16/6}
+
+/* ==== v11: TOC columns must shrink (no nowrap overflow) ==== */
+.toc-sections{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.toc-sec{min-width:0}
+.toc-sec h3{white-space:normal;letter-spacing:.12em}
+.toc-row{min-width:0}
+.toc-row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
