@@ -198,3 +198,7 @@ a{color:inherit}
 
 /* ===== v4: folio sits inside the nav bar, never over content ===== */
 #pageno{position:static;font-size:11px}
+
+/* ===== v5: feature hero absorbs overflow; profile clamp relaxed in 4-col grid ===== */
+.feature .hero,.feature .hero-typo{flex:0 1 20%;min-height:96px}
+.mgrid.many .mtile .pf{font-size:9px;-webkit-line-clamp:4}
