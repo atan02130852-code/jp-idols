@@ -258,3 +258,7 @@ a{color:inherit}
 .mgrid.many .ph{aspect-ratio:4/3}
 .mgrid.many .pf{-webkit-line-clamp:7}
 .mgrid.mid .pf{-webkit-line-clamp:4}
+
+/* ==== v13: taller hero option + TOC trim ==== */
+.feature .hero.tall{flex:0 0 36%}
+.toc-row{padding:1px 0}
